@@ -67,7 +67,9 @@
       if (name.length < 2) return showErr("Please enter your name.");
       if (!/^[+()\-.\s\d]{7,20}$/.test(phone)) return showErr("Please enter a valid phone number so we can reach you.");
 
-      var payload = { name: name, phone: phone, service: service, details: details, page: location.href, ts: new Date().toISOString(), _subject: "New quote request — Knoxville Plumbing Co", _template: "table", _captcha: "false", _honey: "" };
+      // Attribution (Dec 2026): where this lead came from. Endpoint unchanged.
+      var qs = new URLSearchParams(location.search);
+      var payload = { name: name, phone: phone, service: service, details: details, page: location.href, page_url: location.href, landing_page: location.href, referrer: document.referrer || "", utm_source: qs.get("utm_source") || "", utm_medium: qs.get("utm_medium") || "", utm_campaign: qs.get("utm_campaign") || "", utm_term: qs.get("utm_term") || "", ts: new Date().toISOString(), _subject: "New quote request — Knoxville Plumbing Co", _template: "table", _captcha: "false", _honey: "" };
 
       // Attempt real POST. On failure we show an honest error — never a fake success.
       fetch(QUOTE_ENDPOINT, {
