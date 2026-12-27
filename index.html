@@ -20,89 +20,149 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Plumber",
-  "name": "Knoxville Plumbing Co",
-  "description": "Connecting Knoxville-area homeowners with trusted local plumbing professionals for emergency repairs, drain cleaning, water heaters, and more.",
-  "url": "https://knoxvilleplumbingco.com/",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Knoxville",
-    "addressRegion": "TN",
-    "addressCountry": "US"
-  },
-  "areaServed": [
-    {"@type": "City", "name": "Knoxville"},
-    {"@type": "City", "name": "Farragut"},
-    {"@type": "City", "name": "Maryville"},
-    {"@type": "City", "name": "Oak Ridge"},
-    {"@type": "City", "name": "Sevierville"},
-    {"@type": "City", "name": "Powell"},
-    {"@type": "City", "name": "Lenoir City"},
-    {"@type": "City", "name": "Karns"}
-  ],
-  "openingHours": "Mo-Su 00:00-23:59",
-  "priceRange": "$$"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "How fast can a plumber get to me in Knoxville?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "For emergencies, our pros aim for same-day — often within hours. Standard appointments are usually available within 24–48 hours. Request a callback and we'll give you a real arrival window."
+      "@type": "Plumber",
+      "@id": "https://knoxvilleplumbingco.com/#business",
+      "name": "Knoxville Plumbing Co",
+      "url": "https://knoxvilleplumbingco.com/",
+      "description": "Connecting Knoxville-area homeowners with trusted local plumbing professionals for emergency repairs, drain cleaning, water heaters, and more.",
+      "image": "https://knoxvilleplumbingco.com/assets/img/og-cover.jpg",
+      "logo": "https://knoxvilleplumbingco.com/assets/img/og-cover.jpg",
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Knoxville"
+        },
+        {
+          "@type": "City",
+          "name": "Farragut"
+        },
+        {
+          "@type": "City",
+          "name": "Maryville"
+        },
+        {
+          "@type": "City",
+          "name": "Oak Ridge"
+        },
+        {
+          "@type": "City",
+          "name": "Sevierville"
+        },
+        {
+          "@type": "City",
+          "name": "Powell"
+        },
+        {
+          "@type": "City",
+          "name": "Lenoir City"
+        },
+        {
+          "@type": "City",
+          "name": "Karns"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://knoxvilleplumbingco.com/#website",
+      "url": "https://knoxvilleplumbingco.com/",
+      "name": "Knoxville Plumbing Co",
+      "publisher": {
+        "@id": "https://knoxvilleplumbingco.com/#business"
       }
     },
     {
-      "@type": "Question",
-      "name": "How much does a plumber cost in Knoxville?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most residential service calls in Knoxville run $150–$500 depending on the job; bigger work like water heater replacement or sewer repair is quoted upfront before anything starts. You'll always approve the price first."
+      "@type": "WebPage",
+      "@id": "https://knoxvilleplumbingco.com/#webpage",
+      "url": "https://knoxvilleplumbingco.com/",
+      "name": "Plumber in Knoxville, TN | 24/7 Emergency | Knoxville Plumbing Co",
+      "isPartOf": {
+        "@id": "https://knoxvilleplumbingco.com/#website"
+      },
+      "about": {
+        "@id": "https://knoxvilleplumbingco.com/#business"
       }
     },
     {
-      "@type": "Question",
-      "name": "Do you handle plumbing emergencies at night?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes — burst pipes, flooding, and sewer backups can't wait. Emergency requests are monitored 24/7, including weekends and holidays."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are your plumbers licensed and insured?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "That's our policy: we only connect you with professionals who are licensed per Tennessee requirements and carry liability insurance — and you should always ask your pro for their license number. Any reputable plumber provides it happily."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Which areas do you serve?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Knoxville plus Farragut, Maryville, Oak Ridge, Sevierville, Powell, Lenoir City, and Karns. Just outside? Send the form and ask — we may still be able to help."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Will a bunch of companies start calling me?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. Your request goes to ONE matched local pro — we never sell or share your info with a list of companies. If that pro can't reach you or isn't the right fit, tell us and we'll re-match you."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do the pros offer financing?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Many do on larger jobs — water heaters, sewer lines, repipes — with options shown before you commit. Ask about financing when you get your quote."
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How fast can a plumber get to me in Knoxville?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For emergencies, our pros aim for same-day — often within hours. Standard appointments are usually available within 24–48 hours. Request a callback and we'll give you a real arrival window."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a plumber cost in Knoxville?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most residential service calls in Knoxville run $150–$500 depending on the job; bigger work like water heater replacement or sewer repair is quoted upfront before anything starts. You'll always approve the price first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you handle plumbing emergencies at night?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — burst pipes, flooding, and sewer backups can't wait. Emergency requests are monitored 24/7, including weekends and holidays."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are your plumbers licensed and insured?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That's our policy: we only connect you with professionals who are licensed per Tennessee requirements and carry liability insurance — and you should always ask your pro for their license number. Any reputable plumber provides it happily."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which areas do you serve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Knoxville plus Farragut, Maryville, Oak Ridge, Sevierville, Powell, Lenoir City, and Karns. Just outside? Send the form and ask — we may still be able to help."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will a bunch of companies start calling me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Your request goes to ONE matched local pro — we never sell or share your info with a list of companies. If that pro can't reach you or isn't the right fit, tell us and we'll re-match you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do the pros offer financing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Many do on larger jobs — water heaters, sewer lines, repipes — with options shown before you commit. Ask about financing when you get your quote."
+          }
+        }
+      ],
+      "isPartOf": {
+        "@id": "https://knoxvilleplumbingco.com/#webpage"
       }
     }
   ]
@@ -163,6 +223,7 @@
   <!-- SERVICES -->
   <section id="services">
     <div class="container">
+      <p class="lead">Most residential plumbing service calls in Knoxville cost $150–$500: emergency call-outs run $100–$350, drain clearing $150–$300, and water heater replacement $1,200–$2,500 installed. Knoxville Plumbing Co is a referral service — one request matches you with one licensed, insured local pro who confirms a flat price before work starts, and the referral itself is free.</p>
       <span class="eyebrow">Our services</span>
       <h2>Plumbing Services in Knoxville, TN</h2>
       <p class="lead">From middle-of-the-night emergencies to planned upgrades, our network of Knoxville plumbing professionals handles it all.</p>
@@ -400,6 +461,9 @@
           <li><a href="/services/leak-repair.html">Leak Repair</a></li>
           <li><a href="/services/sewer-line-repair.html">Sewer Lines</a></li>
           <li><a href="/property-managers.html">Property Managers</a></li>
+          <li><a href="/plumbing-costs.html">Plumbing Costs</a></li>
+          <li><a href="/permits-and-licensing.html">Permits &amp; Licensing</a></li>
+          <li><a href="/about.html">About / How We Work</a></li>
         </ul>
       </div>
       <div>

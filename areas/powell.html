@@ -20,39 +20,162 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Plumber",
-  "name": "Knoxville Plumbing Co — Powell",
-  "description": "Plumbing services in Powell, TN: emergency repairs, drain cleaning, water heaters, leak detection, sewer lines.",
-  "url": "https://knoxvilleplumbingco.com/areas/powell.html",
-  "areaServed": {"@type": "City", "name": "Powell"},
-  "openingHours": "Mo-Su 00:00-23:59",
-  "priceRange": "$$"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "Do you offer emergency plumbing in Powell?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Yes — burst pipes, major leaks, and sewer backups in Powell get 24/7 emergency response, including nights, weekends, and holidays."}
+      "@type": "Plumber",
+      "@id": "https://knoxvilleplumbingco.com/#business",
+      "name": "Knoxville Plumbing Co",
+      "url": "https://knoxvilleplumbingco.com/",
+      "description": "Plumbing services in Powell, TN: emergency repairs, drain cleaning, water heaters, leak detection, sewer lines.",
+      "image": "https://knoxvilleplumbingco.com/assets/img/og-cover.jpg",
+      "logo": "https://knoxvilleplumbingco.com/assets/img/og-cover.jpg",
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Knoxville"
+        },
+        {
+          "@type": "City",
+          "name": "Farragut"
+        },
+        {
+          "@type": "City",
+          "name": "Maryville"
+        },
+        {
+          "@type": "City",
+          "name": "Oak Ridge"
+        },
+        {
+          "@type": "City",
+          "name": "Sevierville"
+        },
+        {
+          "@type": "City",
+          "name": "Powell"
+        },
+        {
+          "@type": "City",
+          "name": "Lenoir City"
+        },
+        {
+          "@type": "City",
+          "name": "Karns"
+        }
+      ]
     },
     {
-      "@type": "Question",
-      "name": "How fast can a plumber reach my Powell home?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Emergencies are prioritized — many Powell requests see a pro within hours. Standard appointments are usually available within 24–48 hours."}
+      "@type": "WebSite",
+      "@id": "https://knoxvilleplumbingco.com/#website",
+      "url": "https://knoxvilleplumbingco.com/",
+      "name": "Knoxville Plumbing Co",
+      "publisher": {
+        "@id": "https://knoxvilleplumbingco.com/#business"
+      }
     },
     {
-      "@type": "Question",
-      "name": "What plumbing problems are common in Powell?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Aging copper and cast-iron lines in the 1960s–80s housing stock, sewer backups after heavy rain around Beaver Creek, and water heaters in unheated garages failing during cold snaps."}
+      "@type": "WebPage",
+      "@id": "https://knoxvilleplumbingco.com/areas/powell.html#webpage",
+      "url": "https://knoxvilleplumbingco.com/areas/powell.html",
+      "name": "Plumber in Powell, TN | Knoxville Plumbing Co",
+      "isPartOf": {
+        "@id": "https://knoxvilleplumbingco.com/#website"
+      },
+      "about": {
+        "@id": "https://knoxvilleplumbingco.com/#business"
+      }
     },
     {
-      "@type": "Question",
-      "name": "How much does a plumber cost in Powell?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Most residential service calls run $150–$500; larger work like water heater replacement or sewer repair is quoted upfront before anything starts."}
+      "@type": "Service",
+      "name": "Plumbing services in Powell, TN",
+      "serviceType": "Plumbing",
+      "provider": {
+        "@id": "https://knoxvilleplumbingco.com/#business"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Powell"
+      },
+      "url": "https://knoxvilleplumbingco.com/areas/powell.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://knoxvilleplumbingco.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Service Areas",
+          "item": "https://knoxvilleplumbingco.com/#areas"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Powell",
+          "item": "https://knoxvilleplumbingco.com/areas/powell.html"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you offer emergency plumbing in Powell?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — burst pipes, major leaks, and sewer backups in Powell get 24/7 emergency response, including nights, weekends, and holidays."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast can a plumber reach my Powell home?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Emergencies are prioritized — many Powell requests see a pro within hours. Standard appointments are usually available within 24–48 hours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What plumbing problems are common in Powell?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aging copper and cast-iron lines in the 1960s–80s housing stock, sewer backups after heavy rain around Beaver Creek, and water heaters in unheated garages failing during cold snaps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a plumber cost in Powell?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most residential service calls run $150–$500; larger work like water heater replacement or sewer repair is quoted upfront before anything starts."
+          }
+        }
+      ],
+      "isPartOf": {
+        "@id": "https://knoxvilleplumbingco.com/areas/powell.html#webpage"
+      }
     }
   ]
 }
@@ -98,6 +221,7 @@
 
   <section>
     <div class="container">
+      <p class="lead">A plumber in Powell typically charges $150–$500 for most residential service calls; larger work like water heater replacement or sewer repair is quoted flat before anything starts. Emergency requests from Powell are monitored 24/7, many see a pro within hours, and standard appointments are usually available within 24–48 hours. Common Powell problems: aging copper and cast-iron lines in the 1960s–80s housing stock, sewer backups after heavy rain around Beaver Creek, and water heaters in unheated garages failing during cold snaps.</p>
       <span class="eyebrow">Local service</span>
       <h2>Plumbing Services in Powell</h2>
       <p class="lead">Powell is an unincorporated community in northwest Knox County, right up against Halls Crossroads — a deep bench of 1960s–80s homes along Beaver Creek, with fast new growth filling in off Beaver Creek Drive and Clinton Highway. Our network covers both.</p>
@@ -171,6 +295,9 @@
           <li><a href="/services/leak-repair.html">Leak Repair</a></li>
           <li><a href="/services/sewer-line-repair.html">Sewer Lines</a></li>
           <li><a href="/property-managers.html">Property Managers</a></li>
+          <li><a href="/plumbing-costs.html">Plumbing Costs</a></li>
+          <li><a href="/permits-and-licensing.html">Permits &amp; Licensing</a></li>
+          <li><a href="/about.html">About / How We Work</a></li>
         </ul>
       </div>
       <div>

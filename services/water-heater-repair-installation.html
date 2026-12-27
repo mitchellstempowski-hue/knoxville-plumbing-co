@@ -20,39 +20,162 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Plumber",
-  "name": "Knoxville Plumbing Co — Water Heater Services",
-  "description": "Water heater repair and installation in Knoxville, TN: tank and tankless, same-day replacement options.",
-  "url": "https://knoxvilleplumbingco.com/services/water-heater-repair-installation.html",
-  "areaServed": {"@type": "City", "name": "Knoxville"},
-  "openingHours": "Mo-Su 00:00-23:59",
-  "priceRange": "$$"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "How much does water heater replacement cost in Knoxville?",
-      "acceptedAnswer": {"@type": "Answer", "text": "A standard 40–50 gallon tank replacement in Knoxville typically runs $1,200–$2,500 installed; tankless installations run higher depending on gas line and venting needs. You'll always approve the quote first."}
+      "@type": "Plumber",
+      "@id": "https://knoxvilleplumbingco.com/#business",
+      "name": "Knoxville Plumbing Co",
+      "url": "https://knoxvilleplumbingco.com/",
+      "description": "Water heater repair and installation in Knoxville, TN: tank and tankless, same-day replacement options.",
+      "image": "https://knoxvilleplumbingco.com/assets/img/og-cover.jpg",
+      "logo": "https://knoxvilleplumbingco.com/assets/img/og-cover.jpg",
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Knoxville"
+        },
+        {
+          "@type": "City",
+          "name": "Farragut"
+        },
+        {
+          "@type": "City",
+          "name": "Maryville"
+        },
+        {
+          "@type": "City",
+          "name": "Oak Ridge"
+        },
+        {
+          "@type": "City",
+          "name": "Sevierville"
+        },
+        {
+          "@type": "City",
+          "name": "Powell"
+        },
+        {
+          "@type": "City",
+          "name": "Lenoir City"
+        },
+        {
+          "@type": "City",
+          "name": "Karns"
+        }
+      ]
     },
     {
-      "@type": "Question",
-      "name": "How do I know if my water heater needs replacing?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Age over 10 years, rusty water, rumbling or popping noises, water around the base, or hot water that runs out fast. A pro can tell you whether a repair buys meaningful time."}
+      "@type": "WebSite",
+      "@id": "https://knoxvilleplumbingco.com/#website",
+      "url": "https://knoxvilleplumbingco.com/",
+      "name": "Knoxville Plumbing Co",
+      "publisher": {
+        "@id": "https://knoxvilleplumbingco.com/#business"
+      }
     },
     {
-      "@type": "Question",
-      "name": "Tank or tankless — which is better for a Knoxville home?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Tankless saves space and energy and never runs out, but costs more upfront and may need gas-line upgrades. Tanks are cheaper and simpler. A pro sizes either to your household's real hot-water use."}
+      "@type": "WebPage",
+      "@id": "https://knoxvilleplumbingco.com/services/water-heater-repair-installation.html#webpage",
+      "url": "https://knoxvilleplumbingco.com/services/water-heater-repair-installation.html",
+      "name": "Water Heater Repair in Knoxville, TN | Knoxville Plumbing Co",
+      "isPartOf": {
+        "@id": "https://knoxvilleplumbingco.com/#website"
+      },
+      "about": {
+        "@id": "https://knoxvilleplumbingco.com/#business"
+      }
     },
     {
-      "@type": "Question",
-      "name": "Does Knoxville's hard water damage water heaters?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Yes — mineral-heavy water leaves sediment that shortens tank life and cuts efficiency. Annual flushing helps; a pro can check your anode rod and sediment level."}
+      "@type": "Service",
+      "name": "Water Heater Repair and Installation in Knoxville, TN",
+      "serviceType": "Water Heater Repair and Installation",
+      "provider": {
+        "@id": "https://knoxvilleplumbingco.com/#business"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Knoxville"
+      },
+      "url": "https://knoxvilleplumbingco.com/services/water-heater-repair-installation.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://knoxvilleplumbingco.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://knoxvilleplumbingco.com/#services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Water Heater Repair and Installation",
+          "item": "https://knoxvilleplumbingco.com/services/water-heater-repair-installation.html"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does water heater replacement cost in Knoxville?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A standard 40–50 gallon tank replacement in Knoxville typically runs $1,200–$2,500 installed; tankless installations run higher depending on gas line and venting needs. You'll always approve the quote first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I know if my water heater needs replacing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Age over 10 years, rusty water, rumbling or popping noises, water around the base, or hot water that runs out fast. A pro can tell you whether a repair buys meaningful time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Tank or tankless — which is better for a Knoxville home?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tankless saves space and energy and never runs out, but costs more upfront and may need gas-line upgrades. Tanks are cheaper and simpler. A pro sizes either to your household's real hot-water use."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Knoxville's hard water damage water heaters?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — mineral-heavy water leaves sediment that shortens tank life and cuts efficiency. Annual flushing helps; a pro can check your anode rod and sediment level."
+          }
+        }
+      ],
+      "isPartOf": {
+        "@id": "https://knoxvilleplumbingco.com/services/water-heater-repair-installation.html#webpage"
+      }
     }
   ]
 }
@@ -98,6 +221,7 @@
 
   <section>
     <div class="container">
+      <p class="lead">A standard 40–50 gallon tank water heater replacement in Knoxville typically costs $1,200–$2,500 installed; tankless installations run higher depending on gas-line and venting work. Repair is usually worth it on units under about 10 years old; rusty water, rumbling, or water pooling at the base points to replacement. Knoxville’s mineral-heavy water shortens tank life — annual flushing helps.</p>
       <span class="eyebrow">Water heater services</span>
       <h2>Water Heater Repair &amp; Installation in Knoxville</h2>
       <div class="grid grid-3 mt-2">
@@ -196,6 +320,9 @@
           <li><a href="/services/leak-repair.html">Leak Repair</a></li>
           <li><a href="/services/sewer-line-repair.html">Sewer Lines</a></li>
           <li><a href="/property-managers.html">Property Managers</a></li>
+          <li><a href="/plumbing-costs.html">Plumbing Costs</a></li>
+          <li><a href="/permits-and-licensing.html">Permits &amp; Licensing</a></li>
+          <li><a href="/about.html">About / How We Work</a></li>
         </ul>
       </div>
       <div>

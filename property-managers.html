@@ -20,28 +20,147 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Plumber",
-  "name": "Knoxville Plumbing Co",
-  "description": "Connecting Knoxville-area homeowners, landlords, and property managers with trusted local plumbing professionals for emergency repairs, drain cleaning, water heaters, and more.",
-  "url": "https://knoxvilleplumbingco.com/property-managers.html",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Knoxville",
-    "addressRegion": "TN",
-    "addressCountry": "US"
-  },
-  "areaServed": [
-    {"@type": "City", "name": "Knoxville"},
-    {"@type": "City", "name": "Farragut"},
-    {"@type": "City", "name": "Maryville"},
-    {"@type": "City", "name": "Oak Ridge"},
-    {"@type": "City", "name": "Sevierville"},
-    {"@type": "City", "name": "Powell"},
-    {"@type": "City", "name": "Lenoir City"},
-    {"@type": "City", "name": "Karns"}
-  ],
-  "openingHours": "Mo-Su 00:00-23:59",
-  "priceRange": "$$"
+  "@graph": [
+    {
+      "@type": "Plumber",
+      "@id": "https://knoxvilleplumbingco.com/#business",
+      "name": "Knoxville Plumbing Co",
+      "url": "https://knoxvilleplumbingco.com/",
+      "description": "Connecting Knoxville-area homeowners, landlords, and property managers with trusted local plumbing professionals for emergency repairs, drain cleaning, water heaters, and more.",
+      "image": "https://knoxvilleplumbingco.com/assets/img/og-cover.jpg",
+      "logo": "https://knoxvilleplumbingco.com/assets/img/og-cover.jpg",
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Knoxville"
+        },
+        {
+          "@type": "City",
+          "name": "Farragut"
+        },
+        {
+          "@type": "City",
+          "name": "Maryville"
+        },
+        {
+          "@type": "City",
+          "name": "Oak Ridge"
+        },
+        {
+          "@type": "City",
+          "name": "Sevierville"
+        },
+        {
+          "@type": "City",
+          "name": "Powell"
+        },
+        {
+          "@type": "City",
+          "name": "Lenoir City"
+        },
+        {
+          "@type": "City",
+          "name": "Karns"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://knoxvilleplumbingco.com/#website",
+      "url": "https://knoxvilleplumbingco.com/",
+      "name": "Knoxville Plumbing Co",
+      "publisher": {
+        "@id": "https://knoxvilleplumbingco.com/#business"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://knoxvilleplumbingco.com/property-managers.html#webpage",
+      "url": "https://knoxvilleplumbingco.com/property-managers.html",
+      "name": "Plumbing for Landlords & Property Managers in Knoxville, TN | Knoxville Plumbing Co",
+      "isPartOf": {
+        "@id": "https://knoxvilleplumbingco.com/#website"
+      },
+      "about": {
+        "@id": "https://knoxvilleplumbingco.com/#business"
+      }
+    },
+    {
+      "@type": "Service",
+      "name": "Plumbing services for landlords and property managers",
+      "serviceType": "Plumbing",
+      "provider": {
+        "@id": "https://knoxvilleplumbingco.com/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Knoxville"
+        },
+        {
+          "@type": "City",
+          "name": "Farragut"
+        },
+        {
+          "@type": "City",
+          "name": "Maryville"
+        },
+        {
+          "@type": "City",
+          "name": "Oak Ridge"
+        },
+        {
+          "@type": "City",
+          "name": "Sevierville"
+        },
+        {
+          "@type": "City",
+          "name": "Powell"
+        },
+        {
+          "@type": "City",
+          "name": "Lenoir City"
+        },
+        {
+          "@type": "City",
+          "name": "Karns"
+        }
+      ],
+      "url": "https://knoxvilleplumbingco.com/property-managers.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://knoxvilleplumbingco.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Property Managers",
+          "item": "https://knoxvilleplumbingco.com/property-managers.html"
+        }
+      ]
+    }
+  ]
 }
 </script>
 </head>
@@ -164,6 +283,9 @@
           <li><a href="/services/leak-repair.html">Leak Repair</a></li>
           <li><a href="/services/sewer-line-repair.html">Sewer Lines</a></li>
           <li><a href="/property-managers.html">Property Managers</a></li>
+          <li><a href="/plumbing-costs.html">Plumbing Costs</a></li>
+          <li><a href="/permits-and-licensing.html">Permits &amp; Licensing</a></li>
+          <li><a href="/about.html">About / How We Work</a></li>
         </ul>
       </div>
       <div>

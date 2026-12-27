@@ -20,34 +20,154 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Plumber",
-  "name": "Knoxville Plumbing Co — Emergency Plumbing",
-  "description": "24/7 emergency plumbing response in Knoxville, TN: burst pipes, major leaks, sewer backups, no hot water.",
-  "url": "https://knoxvilleplumbingco.com/services/emergency-plumbing.html",
-  "areaServed": {"@type": "City", "name": "Knoxville"},
-  "openingHours": "Mo-Su 00:00-23:59",
-  "priceRange": "$$"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "How fast can an emergency plumber reach me in Knoxville?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Response times vary by time and demand, but emergency requests are prioritized — many Knoxville emergencies see a pro within 1–3 hours. Request a callback for a real ETA right now."}
+      "@type": "Plumber",
+      "@id": "https://knoxvilleplumbingco.com/#business",
+      "name": "Knoxville Plumbing Co",
+      "url": "https://knoxvilleplumbingco.com/",
+      "description": "24/7 emergency plumbing response in Knoxville, TN: burst pipes, major leaks, sewer backups, no hot water.",
+      "image": "https://knoxvilleplumbingco.com/assets/img/og-cover.jpg",
+      "logo": "https://knoxvilleplumbingco.com/assets/img/og-cover.jpg",
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Knoxville"
+        },
+        {
+          "@type": "City",
+          "name": "Farragut"
+        },
+        {
+          "@type": "City",
+          "name": "Maryville"
+        },
+        {
+          "@type": "City",
+          "name": "Oak Ridge"
+        },
+        {
+          "@type": "City",
+          "name": "Sevierville"
+        },
+        {
+          "@type": "City",
+          "name": "Powell"
+        },
+        {
+          "@type": "City",
+          "name": "Lenoir City"
+        },
+        {
+          "@type": "City",
+          "name": "Karns"
+        }
+      ]
     },
     {
-      "@type": "Question",
-      "name": "Does emergency plumbing cost more?",
-      "acceptedAnswer": {"@type": "Answer", "text": "After-hours work typically carries an emergency dispatch fee on top of the repair. You'll always approve the total price before work begins — no surprises."}
+      "@type": "WebSite",
+      "@id": "https://knoxvilleplumbingco.com/#website",
+      "url": "https://knoxvilleplumbingco.com/",
+      "name": "Knoxville Plumbing Co",
+      "publisher": {
+        "@id": "https://knoxvilleplumbingco.com/#business"
+      }
     },
     {
-      "@type": "Question",
-      "name": "What counts as a plumbing emergency?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Anything causing active water damage, sewage exposure, or leaving you without water: burst pipes, major leaks, sewer backups, water heater ruptures. A dripping faucet can wait; a flooded laundry room can't."}
+      "@type": "WebPage",
+      "@id": "https://knoxvilleplumbingco.com/services/emergency-plumbing.html#webpage",
+      "url": "https://knoxvilleplumbingco.com/services/emergency-plumbing.html",
+      "name": "Emergency Plumber in Knoxville, TN — 24/7 | Knoxville Plumbing Co",
+      "isPartOf": {
+        "@id": "https://knoxvilleplumbingco.com/#website"
+      },
+      "about": {
+        "@id": "https://knoxvilleplumbingco.com/#business"
+      }
+    },
+    {
+      "@type": "Service",
+      "name": "Emergency Plumbing in Knoxville, TN",
+      "serviceType": "Emergency Plumbing",
+      "provider": {
+        "@id": "https://knoxvilleplumbingco.com/#business"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Knoxville"
+      },
+      "url": "https://knoxvilleplumbingco.com/services/emergency-plumbing.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://knoxvilleplumbingco.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://knoxvilleplumbingco.com/#services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Emergency Plumbing",
+          "item": "https://knoxvilleplumbingco.com/services/emergency-plumbing.html"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How fast can an emergency plumber reach me in Knoxville?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Response times vary by time and demand, but emergency requests are prioritized — many Knoxville emergencies see a pro within 1–3 hours. Request a callback for a real ETA right now."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does emergency plumbing cost more?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "After-hours work typically carries an emergency dispatch fee on top of the repair. You'll always approve the total price before work begins — no surprises."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What counts as a plumbing emergency?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Anything causing active water damage, sewage exposure, or leaving you without water: burst pipes, major leaks, sewer backups, water heater ruptures. A dripping faucet can wait; a flooded laundry room can't."
+          }
+        }
+      ],
+      "isPartOf": {
+        "@id": "https://knoxvilleplumbingco.com/services/emergency-plumbing.html#webpage"
+      }
     }
   ]
 }
@@ -108,6 +228,7 @@
 
   <section>
     <div class="container">
+      <p class="lead">An emergency plumber in Knoxville typically charges a $100–$350 emergency call-out trip fee plus the repair, and you approve the total before work begins. Burst pipes, major leaks, sewer backups, and ruptured water heaters count as emergencies; requests are monitored 24/7 and many Knoxville emergencies see a pro within hours. Shut off your main water valve first, then request a callback.</p>
       <span class="eyebrow">What we handle</span>
       <h2>Plumbing Emergencies We Fix in Knoxville</h2>
       <div class="grid grid-3 mt-2">
@@ -206,6 +327,9 @@
           <li><a href="/services/leak-repair.html">Leak Repair</a></li>
           <li><a href="/services/sewer-line-repair.html">Sewer Lines</a></li>
           <li><a href="/property-managers.html">Property Managers</a></li>
+          <li><a href="/plumbing-costs.html">Plumbing Costs</a></li>
+          <li><a href="/permits-and-licensing.html">Permits &amp; Licensing</a></li>
+          <li><a href="/about.html">About / How We Work</a></li>
         </ul>
       </div>
       <div>

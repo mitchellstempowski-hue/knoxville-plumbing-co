@@ -20,39 +20,162 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Plumber",
-  "name": "Knoxville Plumbing Co — Drain Cleaning",
-  "description": "Drain cleaning in Knoxville, TN: clogged drains, hydro-jetting, camera inspection, main-line clearing.",
-  "url": "https://knoxvilleplumbingco.com/services/drain-cleaning.html",
-  "areaServed": {"@type": "City", "name": "Knoxville"},
-  "openingHours": "Mo-Su 00:00-23:59",
-  "priceRange": "$$"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "How much does drain cleaning cost in Knoxville?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Simple sink or tub clogs in Knoxville typically run $150–$300; main-line clearing with a camera inspection usually runs $250–$500. You'll always approve the price before work starts."}
+      "@type": "Plumber",
+      "@id": "https://knoxvilleplumbingco.com/#business",
+      "name": "Knoxville Plumbing Co",
+      "url": "https://knoxvilleplumbingco.com/",
+      "description": "Drain cleaning in Knoxville, TN: clogged drains, hydro-jetting, camera inspection, main-line clearing.",
+      "image": "https://knoxvilleplumbingco.com/assets/img/og-cover.jpg",
+      "logo": "https://knoxvilleplumbingco.com/assets/img/og-cover.jpg",
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Knoxville"
+        },
+        {
+          "@type": "City",
+          "name": "Farragut"
+        },
+        {
+          "@type": "City",
+          "name": "Maryville"
+        },
+        {
+          "@type": "City",
+          "name": "Oak Ridge"
+        },
+        {
+          "@type": "City",
+          "name": "Sevierville"
+        },
+        {
+          "@type": "City",
+          "name": "Powell"
+        },
+        {
+          "@type": "City",
+          "name": "Lenoir City"
+        },
+        {
+          "@type": "City",
+          "name": "Karns"
+        }
+      ]
     },
     {
-      "@type": "Question",
-      "name": "Will chemical drain cleaners fix my clog?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Usually not — and they can damage pipes and create hazards for whoever works on the drain next. Mechanical clearing or hydro-jetting solves the actual blockage."}
+      "@type": "WebSite",
+      "@id": "https://knoxvilleplumbingco.com/#website",
+      "url": "https://knoxvilleplumbingco.com/",
+      "name": "Knoxville Plumbing Co",
+      "publisher": {
+        "@id": "https://knoxvilleplumbingco.com/#business"
+      }
     },
     {
-      "@type": "Question",
-      "name": "Why do my drains keep clogging in Knoxville?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Tree roots invading older clay or cast-iron sewer laterals are a top cause in Knoxville's older neighborhoods, along with grease buildup in kitchen lines. A camera inspection finds the real reason."}
+      "@type": "WebPage",
+      "@id": "https://knoxvilleplumbingco.com/services/drain-cleaning.html#webpage",
+      "url": "https://knoxvilleplumbingco.com/services/drain-cleaning.html",
+      "name": "Drain Cleaning in Knoxville, TN | Knoxville Plumbing Co",
+      "isPartOf": {
+        "@id": "https://knoxvilleplumbingco.com/#website"
+      },
+      "about": {
+        "@id": "https://knoxvilleplumbingco.com/#business"
+      }
     },
     {
-      "@type": "Question",
-      "name": "What is hydro-jetting and do I need it?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Hydro-jetting uses high-pressure water to scour the inside of the pipe — it's the best fix for grease, sludge, and root-heavy lines. A pro can tell you whether a standard auger or a jetting is right for your clog."}
+      "@type": "Service",
+      "name": "Drain Cleaning in Knoxville, TN",
+      "serviceType": "Drain Cleaning",
+      "provider": {
+        "@id": "https://knoxvilleplumbingco.com/#business"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Knoxville"
+      },
+      "url": "https://knoxvilleplumbingco.com/services/drain-cleaning.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://knoxvilleplumbingco.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://knoxvilleplumbingco.com/#services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Drain Cleaning",
+          "item": "https://knoxvilleplumbingco.com/services/drain-cleaning.html"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does drain cleaning cost in Knoxville?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Simple sink or tub clogs in Knoxville typically run $150–$300; main-line clearing with a camera inspection usually runs $250–$500. You'll always approve the price before work starts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will chemical drain cleaners fix my clog?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not — and they can damage pipes and create hazards for whoever works on the drain next. Mechanical clearing or hydro-jetting solves the actual blockage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do my drains keep clogging in Knoxville?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tree roots invading older clay or cast-iron sewer laterals are a top cause in Knoxville's older neighborhoods, along with grease buildup in kitchen lines. A camera inspection finds the real reason."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is hydro-jetting and do I need it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hydro-jetting uses high-pressure water to scour the inside of the pipe — it's the best fix for grease, sludge, and root-heavy lines. A pro can tell you whether a standard auger or a jetting is right for your clog."
+          }
+        }
+      ],
+      "isPartOf": {
+        "@id": "https://knoxvilleplumbingco.com/services/drain-cleaning.html#webpage"
+      }
     }
   ]
 }
@@ -98,6 +221,7 @@
 
   <section>
     <div class="container">
+      <p class="lead">Drain cleaning in Knoxville typically costs $150–$300 for a sink, tub, or shower clog and $250–$500 for main-line clearing with a camera inspection. The right fix depends on the cause — grease, hair, or tree roots in older clay and cast-iron laterals — which is why a camera inspection comes before any quote. You approve the flat price before work starts.</p>
       <span class="eyebrow">Drain services</span>
       <h2>Drain Cleaning Services in Knoxville</h2>
       <div class="grid grid-3 mt-2">
@@ -197,6 +321,9 @@
           <li><a href="/services/leak-repair.html">Leak Repair</a></li>
           <li><a href="/services/sewer-line-repair.html">Sewer Lines</a></li>
           <li><a href="/property-managers.html">Property Managers</a></li>
+          <li><a href="/plumbing-costs.html">Plumbing Costs</a></li>
+          <li><a href="/permits-and-licensing.html">Permits &amp; Licensing</a></li>
+          <li><a href="/about.html">About / How We Work</a></li>
         </ul>
       </div>
       <div>

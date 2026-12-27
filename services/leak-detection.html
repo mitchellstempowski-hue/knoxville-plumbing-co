@@ -20,39 +20,162 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Plumber",
-  "name": "Knoxville Plumbing Co — Leak Detection",
-  "description": "Leak detection in Knoxville, TN: slab leaks, hidden wall leaks, acoustic and thermal detection.",
-  "url": "https://knoxvilleplumbingco.com/services/leak-detection.html",
-  "areaServed": {"@type": "City", "name": "Knoxville"},
-  "openingHours": "Mo-Su 00:00-23:59",
-  "priceRange": "$$"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "How much does leak detection cost in Knoxville?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Professional leak detection in Knoxville typically runs $150–$400 depending on the situation; slab-leak location and repair are quoted separately. You'll always approve the price first."}
+      "@type": "Plumber",
+      "@id": "https://knoxvilleplumbingco.com/#business",
+      "name": "Knoxville Plumbing Co",
+      "url": "https://knoxvilleplumbingco.com/",
+      "description": "Leak detection in Knoxville, TN: slab leaks, hidden wall leaks, acoustic and thermal detection.",
+      "image": "https://knoxvilleplumbingco.com/assets/img/og-cover.jpg",
+      "logo": "https://knoxvilleplumbingco.com/assets/img/og-cover.jpg",
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Knoxville"
+        },
+        {
+          "@type": "City",
+          "name": "Farragut"
+        },
+        {
+          "@type": "City",
+          "name": "Maryville"
+        },
+        {
+          "@type": "City",
+          "name": "Oak Ridge"
+        },
+        {
+          "@type": "City",
+          "name": "Sevierville"
+        },
+        {
+          "@type": "City",
+          "name": "Powell"
+        },
+        {
+          "@type": "City",
+          "name": "Lenoir City"
+        },
+        {
+          "@type": "City",
+          "name": "Karns"
+        }
+      ]
     },
     {
-      "@type": "Question",
-      "name": "What are signs of a slab leak?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Hot spots on the floor, unexplained high water bills, the sound of running water when nothing's on, damp carpet or flooring, and cracks in walls or flooring."}
+      "@type": "WebSite",
+      "@id": "https://knoxvilleplumbingco.com/#website",
+      "url": "https://knoxvilleplumbingco.com/",
+      "name": "Knoxville Plumbing Co",
+      "publisher": {
+        "@id": "https://knoxvilleplumbingco.com/#business"
+      }
     },
     {
-      "@type": "Question",
-      "name": "How do plumbers find leaks without tearing up walls?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Acoustic listening equipment, thermal imaging, and moisture meters pinpoint the leak's location so the repair opening is small and targeted."}
+      "@type": "WebPage",
+      "@id": "https://knoxvilleplumbingco.com/services/leak-detection.html#webpage",
+      "url": "https://knoxvilleplumbingco.com/services/leak-detection.html",
+      "name": "Leak Detection in Knoxville, TN | Knoxville Plumbing Co",
+      "isPartOf": {
+        "@id": "https://knoxvilleplumbingco.com/#website"
+      },
+      "about": {
+        "@id": "https://knoxvilleplumbingco.com/#business"
+      }
     },
     {
-      "@type": "Question",
-      "name": "Are slab leaks common in Knoxville?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Yes — many Knoxville homes sit on slab foundations over clay-heavy soil that shifts with the seasons, stressing the pipes underneath. Early detection saves thousands in water damage."}
+      "@type": "Service",
+      "name": "Leak Detection in Knoxville, TN",
+      "serviceType": "Leak Detection",
+      "provider": {
+        "@id": "https://knoxvilleplumbingco.com/#business"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Knoxville"
+      },
+      "url": "https://knoxvilleplumbingco.com/services/leak-detection.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://knoxvilleplumbingco.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://knoxvilleplumbingco.com/#services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Leak Detection",
+          "item": "https://knoxvilleplumbingco.com/services/leak-detection.html"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does leak detection cost in Knoxville?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Professional leak detection in Knoxville typically runs $150–$400 depending on the situation; slab-leak location and repair are quoted separately. You'll always approve the price first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are signs of a slab leak?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hot spots on the floor, unexplained high water bills, the sound of running water when nothing's on, damp carpet or flooring, and cracks in walls or flooring."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do plumbers find leaks without tearing up walls?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Acoustic listening equipment, thermal imaging, and moisture meters pinpoint the leak's location so the repair opening is small and targeted."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are slab leaks common in Knoxville?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — many Knoxville homes sit on slab foundations over clay-heavy soil that shifts with the seasons, stressing the pipes underneath. Early detection saves thousands in water damage."
+          }
+        }
+      ],
+      "isPartOf": {
+        "@id": "https://knoxvilleplumbingco.com/services/leak-detection.html#webpage"
+      }
     }
   ]
 }
@@ -98,6 +221,7 @@
 
   <section>
     <div class="container">
+      <p class="lead">Professional leak detection in Knoxville typically costs $150–$400; slab-leak location and repair are quoted separately once the leak is found. Pros pinpoint hidden leaks with acoustic listening equipment, thermal imaging, and moisture meters — no demolition guessing. Warning signs: a climbing water bill, hot spots on the floor, or the sound of running water when nothing is on.</p>
       <span class="eyebrow">Leak services</span>
       <h2>Leak Detection &amp; Repair in Knoxville</h2>
       <div class="grid grid-3 mt-2">
@@ -195,6 +319,9 @@
           <li><a href="/services/leak-repair.html">Leak Repair</a></li>
           <li><a href="/services/sewer-line-repair.html">Sewer Lines</a></li>
           <li><a href="/property-managers.html">Property Managers</a></li>
+          <li><a href="/plumbing-costs.html">Plumbing Costs</a></li>
+          <li><a href="/permits-and-licensing.html">Permits &amp; Licensing</a></li>
+          <li><a href="/about.html">About / How We Work</a></li>
         </ul>
       </div>
       <div>
