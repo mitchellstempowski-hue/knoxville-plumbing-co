@@ -57,3 +57,7 @@ Knoxville, Farragut, Maryville, Oak Ridge, Sevierville, Powell, Lenoir City, and
 - Pros referred are licensed per Tennessee requirements and carry liability insurance; homeowners should always ask the pro for their license number.
 - Emergency requests are monitored 24/7, including weekends and holidays; pros aim for same-day service, often within hours.
 - Price ranges on this site are typical local ranges, not guaranteed quotes; the matched pro confirms one flat price after diagnosis, before work starts.
+
+## Full content
+
+- [Full site content (llms-full.txt)](https://knoxvilleplumbingco.com/llms-full.txt): the complete text of every page on this site, for AI crawlers and search engines.
