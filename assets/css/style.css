@@ -311,3 +311,39 @@ section { padding: 4.2rem 0; }
 .triage-steps { margin: 0 0 1rem; padding-left: 1.4rem; display: grid; gap: .6rem; }
 .triage-card p:last-child { margin-bottom: 0; }
 .callbar .text-us { background: var(--accent-soft); color: var(--navy); }
+
+/* ---------- Sticky quote bar + form-first CTAs (Phase 2) ---------- */
+#quote, #quote-end { scroll-margin-top: 90px; }
+.talk-link { font-weight: 700; }
+.hero .talk-link { color: #ffb37e; align-self: center; }
+.sticky-quote {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 70;
+  display: flex; align-items: center; justify-content: center; gap: 1rem; flex-wrap: wrap;
+  background: linear-gradient(180deg, #123354, var(--navy-dark)); color: #fff;
+  padding: .6rem 1rem; box-shadow: 0 -6px 24px rgba(6,22,40,.28);
+  transform: translateY(0); opacity: 1;
+  transition: transform .35s cubic-bezier(.22,1,.36,1), opacity .35s cubic-bezier(.22,1,.36,1);
+}
+.sticky-quote.sq-hidden { transform: translateY(110%); opacity: 0; pointer-events: none; }
+.sticky-quote .sq-text { margin: 0; font-weight: 600; font-size: .95rem; }
+.sticky-quote .sq-btn { padding: .55rem 1.15rem; font-size: .95rem; }
+.sticky-quote .sq-call { color: #c9d9ea; font-weight: 600; font-size: .92rem; }
+.sticky-quote .sq-x {
+  background: none; border: 0; color: #fff; font-size: 1.35rem; line-height: 1;
+  cursor: pointer; padding: .2rem .45rem;
+}
+body.sq-pad { padding-bottom: 4.4rem; }
+@media (max-width: 759px) {
+  /* Sit above the existing mobile call bar instead of covering it */
+  .sticky-quote { bottom: 3.55rem; }
+  body.sq-pad { padding-bottom: 8rem; }
+}
+@media (max-width: 560px) {
+  .sticky-quote .sq-text { display: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sticky-quote { transition: none; }
+}

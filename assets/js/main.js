@@ -35,8 +35,7 @@
   /* Quote form — posts JSON to FormSubmit, which emails the lead to the
      business inbox (GitHub Pages can't run PHP; no Hostinger backend). */
   var QUOTE_ENDPOINT = "https://formsubmit.co/ajax/b77fc05b4ad60a601ad2911573ae0eeb"; // FormSubmit alias for the business inbox
-  var form = document.getElementById("quoteForm");
-  if (form) {
+  document.querySelectorAll("form.quote-form").forEach(function (form) {
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var err = form.querySelector(".form-error");
@@ -95,6 +94,27 @@
         ok.scrollIntoView({ behavior: "smooth", block: "center" });
       }
     });
+  });
+
+  /* Sticky quote bar — dismiss persists for the session */
+  var sq = document.querySelector(".sticky-quote");
+  if (sq) {
+    var sqDismissed = false;
+    try { sqDismissed = sessionStorage.getItem("sqDismissed") === "1"; } catch (e) {}
+    if (sqDismissed) {
+      sq.classList.add("sq-hidden");
+      sq.style.display = "none";
+    } else {
+      document.body.classList.add("sq-pad");
+    }
+    var sqx = sq.querySelector(".sq-x");
+    if (sqx) {
+      sqx.addEventListener("click", function () {
+        sq.classList.add("sq-hidden");
+        document.body.classList.remove("sq-pad");
+        try { sessionStorage.setItem("sqDismissed", "1"); } catch (e) {}
+      });
+    }
   }
 
   /* Footer year */
